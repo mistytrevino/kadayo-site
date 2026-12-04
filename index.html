@@ -313,7 +313,7 @@ const ic=document.getElementById('sdic');
 const lay=()=>{
   // Size her to the card, not the card to her: the card is 76% of her height,
   // so her head always rises clearly above its top edge (the pop out).
-  const phone=innerWidth<600, AR=0.816, POP=phone?0.74:0.72;
+  const phone=innerWidth<600, AR=0.8189, POP=phone?0.74:0.72;
   const min=phone?135:235, max=phone?155:345;
   let W=phone?150:300;
   const set=w=>{ const H=w/AR, behind=Math.round(w*0.94), gap=phone?12:30, capW=0;
